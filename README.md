@@ -103,7 +103,7 @@ Bump `APP_VERSION` in `PaintedDesktop/settings.py`, commit, then push a matching
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
 
 ## Contributing
 
